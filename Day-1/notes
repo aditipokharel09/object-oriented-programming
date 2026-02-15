@@ -1,0 +1,33 @@
+The Basics (Classes, Objects, and self)
+Think of a Class as a blueprint (like a drawing of a house) and an Object as the actual house built from that blueprint.
+
+Key Concepts:
+Attributes: Data stored inside the object (like color or brand).
+
+Methods: Actions the object can do (like drive or stop).
+
+Constructor (__init__): A special function that runs automatically when you create a new object. It "sets up" the initial data.
+
+self: This is Python's way of saying "this specific object." It ensures that if you have two different cars, changing the color of one doesn't change the color of the other.
+
+Encapsulation (Privacy, Getters, and Setters)
+In a real app, you don't want anyone to just reach into your code and change your bank balance to a billion dollars. We use Encapsulation to hide data and control how it’s modified.
+
+Public: name (Anyone can see/change it)
+
+Protected: _name (A hint to other coders: "Please don't touch this unless you know what you're doing")
+
+Private: __name (Python actually hides this so it's hard to access from outside the class)
+
+
+Understanding Access Modifiers
+Python uses naming conventions to indicate how "private" a member should be:
+
+Public: No underscore (e.g., self.name). Accessible from anywhere.
+
+Protected: Single underscore (e.g., self._tax_id). A hint to other developers that this is internal; it can still be accessed, but it's discouraged.
+
+Private: Double underscore (e.g., self.__balance). Python performs "name mangling" to make it much harder to access from outside the class.
+
+Getters, Setters, and Property Decorators
+Instead of letting people change data directly, we use Getters to read data and Setters to modify it. The @property decorator makes these methods behave like simple attributes, keeping your code clean.
